@@ -1,0 +1,92 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  color: #f1e6c9;
+  background: #171b14;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: clamp(14px, 4vw, 36px);
+  background: radial-gradient(ellipse at 50% 16%, #303729, #171b14 65%);
+}
+.shelter {
+  width: min(100%, 680px);
+  margin-inline: auto;
+  background: #252a20;
+  border: 1px solid #6b6148;
+  box-shadow: 0 16px 48px #11160fa3;
+}
+header {
+  display: flex;
+  min-height: 55px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 4px clamp(14px, 4vw, 30px);
+}
+.setting {
+  margin: 0;
+  color: #e0d3ad;
+  font-size: .83rem;
+  letter-spacing: .05em;
+}
+.languages { display: flex; gap: 6px; }
+.languages a {
+  min-width: 45px;
+  padding: 10px 5px;
+  border-bottom: 2px solid transparent;
+  color: #cfc5a8;
+  font-size: .76rem;
+  font-weight: 650;
+  text-align: center;
+  text-decoration: none;
+}
+.languages a[aria-current] { color: #edca88; border-bottom-color: #d7ae6d; }
+.yard {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: cover;
+  border-block: 1px solid #796447;
+}
+.copy { padding: clamp(20px, 5vw, 40px); }
+h1 {
+  margin: 0;
+  font: 700 clamp(1.95rem, 7vw, 3.15rem)/1.08 Georgia, serif;
+}
+.description {
+  max-width: 490px;
+  margin: 12px 0 24px;
+  color: #e2d8bb;
+  line-height: 1.55;
+}
+.download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 49px;
+  padding: 10px 18px;
+  border: 1px solid #f0ca87;
+  background: #dcba7a;
+  color: #241e13;
+  font-weight: 750;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 3px 0 #816a43;
+}
+.download:hover { background: #eed197; }
+a:focus-visible { outline: 3px solid #f1d596; outline-offset: 4px; }
+.build, .install {
+  color: #d1c7a8;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.build { margin: 14px 0 0; }
+.install { margin: 18px 0 0; max-width: 465px; }
+@media (max-width: 420px) {
+  .download { width: 100%; }
+}
