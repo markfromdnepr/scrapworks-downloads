@@ -1,6 +1,6 @@
-# Scrapworks downloads
+# Життя після
 
-The [Android download page](https://scrapworks-game.onrender.com/) serves the current signed APK for Scrapworks. Render publishes `public/` after running `node release.mjs build`.
+The [Android download page](https://scrapworks-game.onrender.com/) serves the current signed APK for «Життя після». Render publishes `public/` after running `node release.mjs build`.
 
 ## Publish an update
 

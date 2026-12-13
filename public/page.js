@@ -3,7 +3,6 @@ const requestedLanguage = new URLSearchParams(location.search).get("lang");
 const language = requestedLanguage === "ru" ? "ru" : "uk";
 
 document.documentElement.lang = language;
-document.title = language === "ru" ? "Завод из хлама · Android" : "Завод із брухту · Android";
 document.querySelector(".languages").setAttribute("aria-label", language === "ru" ? "Язык" : "Мова");
 for (const link of choices) {
   if (link.lang === language) link.setAttribute("aria-current", "true");
