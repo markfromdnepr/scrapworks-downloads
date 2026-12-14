@@ -1,7 +1,7 @@
 {
-  "version": "0.14.1",
-  "version_code": 29,
-  "apk_url": "https://github.com/markfromdnepr/scrapworks-downloads/releases/download/v0.14.1/Scrapworks-0.14.1.apk",
-  "sha256": "f9d303dc2cae2837cff602a145544f9e9c945b4ac4496691cfce375b01ac5e15",
-  "size_bytes": 100057448
+  "version": "0.14.2",
+  "version_code": 30,
+  "apk_url": "https://github.com/markfromdnepr/scrapworks-downloads/releases/download/v0.14.2/Scrapworks-0.14.2.apk",
+  "sha256": "91d0d3e450e444eabda21188070b483f0a4704d172f0d26496ba0995f683aaab",
+  "size_bytes": 100069885
 }
