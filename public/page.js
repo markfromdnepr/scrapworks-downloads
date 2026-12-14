@@ -3,6 +3,10 @@ const requestedLanguage = new URLSearchParams(location.search).get("lang");
 const language = requestedLanguage === "ru" ? "ru" : "uk";
 
 document.documentElement.lang = language;
+if (language === "ru") {
+  const cover = document.querySelector(".cover-art img");
+  cover.alt = cover.dataset.altRu;
+}
 document.querySelector(".languages").setAttribute("aria-label", language === "ru" ? "Язык" : "Мова");
 for (const link of choices) {
   if (link.lang === language) link.setAttribute("aria-current", "true");

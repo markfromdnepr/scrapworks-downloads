@@ -3,8 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#171b14">
-  <meta name="description" content="Завантажити гру «Життя після» для Android.">
+  <meta name="theme-color" content="#191a15">
+  <meta name="description" content="Повернися до покинутого українського села й відбудуй свій дім у грі «Життя після» для Android.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Життя після">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <meta property="og:title" content="Життя після">
+  <meta property="og:description" content="Україна, 2030 рік. Повернися в покинуте село, відбудуй свій дім і дізнайся, куди зникли люди.">
+  <meta property="og:url" content="https://scrapworks-game.onrender.com/">
+  <meta property="og:image" content="https://scrapworks-game.onrender.com/zhyttia-pislia.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1536">
+  <meta property="og:image:alt" content="Піксельна ілюстрація з гри. З вікна видно сільську вулицю та український прапор.">
+  <meta name="twitter:card" content="summary">
   <title>Життя після · Android</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./page.js" defer></script>
@@ -13,19 +26,25 @@
   <main class="shelter">
     <header>
       <p class="setting" data-uk="Україна · 2030" data-ru="Украина · 2030">Україна · 2030</p>
-      <div class="languages" role="group" aria-label="Мова">
+      <nav class="languages" aria-label="Мова">
         <a href="?lang=uk" lang="uk" aria-current="true">УКР</a>
         <a href="?lang=ru" lang="ru">РУС</a>
-      </div>
+      </nav>
     </header>
-    <img class="yard" src="./yard.jpg" width="640" height="448" alt="" fetchpriority="high">
-    <section class="copy" aria-labelledby="title">
-      <h1 id="title" lang="uk">Життя після</h1>
-      <p class="description" data-uk="Повернися у рідне село. Полагодь майстерню, обшукай околиці й збери перші машини з того, що вціліло." data-ru="Вернись в родное село. Почини мастерскую, исследуй окрестности и собери первые машины из того, что уцелело.">Повернися у рідне село. Полагодь майстерню, обшукай околиці й збери перші машини з того, що вціліло.</p>
-      <a class="download" href="./download/Scrapworks.apk" download="Scrapworks.apk" data-uk="Завантажити для Android" data-ru="Скачать для Android">Завантажити для Android</a>
-      <p class="build" hidden><span data-uk="Версія" data-ru="Версия">Версія</span> <span id="version"></span> <span id="size"></span></p>
-      <p class="install" data-uk="Установи APK поверх гри, щоб зберегти прогрес. Далі оновлення можна завантажувати з головного меню." data-ru="Установи APK поверх игры, чтобы сохранить прогресс. Дальше обновления можно скачивать из главного меню.">Установи APK поверх гри, щоб зберегти прогрес. Далі оновлення можна завантажувати з головного меню.</p>
-    </section>
+    <div class="preview">
+      <a class="cover-art" href="./zhyttia-pislia.png">
+        <img src="./zhyttia-pislia.png" width="1024" height="1536" fetchpriority="high"
+          alt="Сільська вулиця після дощу. На вікні стара чашка й ключ, за вікном український прапор."
+          data-alt-ru="Сельская улица после дождя. На окне старая чашка и ключ, за окном украинский флаг.">
+        <span class="art-caption" data-uk="Кадр зі вступу ↗" data-ru="Кадр из вступления ↗">Кадр зі вступу ↗</span>
+      </a>
+      <section class="copy" aria-labelledby="title">
+        <h1 id="title" lang="uk">Життя після</h1>
+        <p class="description" data-uk="Повернися до покинутого села. Відбудуй свій дім, збери майстерню з уцілілих деталей і дізнайся, куди зникли люди." data-ru="Вернись в опустевшее село. Восстанови свой дом, собери мастерскую из уцелевших деталей и узнай, куда исчезли люди.">Повернися до покинутого села. Відбудуй свій дім, збери майстерню з уцілілих деталей і дізнайся, куди зникли люди.</p>
+        <a class="download" href="./download/Scrapworks.apk" download="Scrapworks.apk" data-uk="Завантажити для Android" data-ru="Скачать для Android">Завантажити для Android</a>
+        <p class="build" hidden><span data-uk="Версія" data-ru="Версия">Версія</span> <span id="version"></span> <span id="size"></span></p>
+      </section>
+    </div>
   </main>
 </body>
 </html>
